@@ -42,7 +42,7 @@ func (app *Config) writeJSON(w http.ResponseWriter, status int, data any, header
 
 	if len(headers) > 0 {
 		for key, value := range headers[0] {
-			w.Header()[key] = value // advanced fora sa mapama
+			w.Header()[key] = value
 		}
 	}
 
