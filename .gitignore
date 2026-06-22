@@ -1,0 +1,45 @@
+# Go build artifacts
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+coverage.out
+
+# Local build outputs and generated binaries
+bin/
+build/
+dist/
+tmp/
+front-end/frontApp
+broker-service/brokerApp
+authentication-service/authApp
+logger-service/loggerApp
+mail-service/mailApp
+listener-service/listenerApp
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Local service data and logs
+db-data/
+data/
+logs/*.log
+logger-service/logs/*.log
+broker-service/logs/*.log
+
+# Editor and OS files
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Dependencies
+vendor/
